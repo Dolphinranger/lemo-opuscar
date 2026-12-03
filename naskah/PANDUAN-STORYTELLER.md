@@ -85,6 +85,12 @@ Siapa dia?
 - Jaringan listrik 1882: Pearl Street Station, New York. Jumlah lampu dan pelanggan berbeda-beda di tiap sumber.
 - Edison bukan satu-satunya pengembang bola lampu (misalnya Joseph Swan). Ia yang membuatnya praktis dan tahan lama.
 
+## 5b. Versi siap suara
+- Episode 1 versi rapi untuk voice-over: `naskah/episode-01-edison-SUARA.txt`.
+- Aturan versi suara: tanpa label dan tanpa format tebal; angka dan tahun ditulis
+  dengan huruf; jeda ditandai "..." dan baris kosong; kutipan yang belum pasti
+  diubah menjadi kalimat narator.
+
 ## 6. Rencana berikutnya
 - **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC), menjawab misteri di akhir Episode 1.
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
