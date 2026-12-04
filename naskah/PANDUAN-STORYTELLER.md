@@ -51,6 +51,13 @@ Yang direvisi adalah **kedalaman cerita**:
 - **Berlaku untuk naskah berikutnya (Episode 3 dan seterusnya).** Episode 1 dan 2
   TIDAK ditulis ulang; keduanya tetap seperti versi siap suara yang sudah ada.
 
+## 4c. Revisi pengguna: variasi hook (WAJIB)
+- Pola "Pernahkah kamu bertanya-tanya…" sudah dipakai di Episode 1 dan 2; **jangan diulang lagi**.
+- Setiap episode memakai bentuk pembuka yang berbeda dari episode sebelumnya.
+  Pilihan bentuk: pertanyaan langsung yang tajam, adegan dramatis lalu pertanyaan,
+  fakta mengejutkan lalu pertanyaan, "bayangkan…", atau kutipan/kejadian nyata lalu pertanyaan.
+- Hook tetap ditutup dengan pertanyaan yang menyambung dari misteri episode sebelumnya.
+
 ## 5. Naskah yang disetujui
 
 ### Episode 1: "Ribuan Kegagalan Sebelum Cahaya" (Thomas Alva Edison, ±2 menit)
