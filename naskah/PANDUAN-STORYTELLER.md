@@ -92,7 +92,8 @@ Siapa dia?
   diubah menjadi kalimat narator.
 
 ## 6. Rencana berikutnya
-- **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC), menjawab misteri di akhir Episode 1.
+- **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: DRAF di `naskah/episode-02-tesla-DRAF.md`.
+- **Episode 3 (kandidat):** misteri catatan Tesla yang dibawa pemerintah setelah ia meninggal (jembatan dari akhir Episode 2).
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
 
