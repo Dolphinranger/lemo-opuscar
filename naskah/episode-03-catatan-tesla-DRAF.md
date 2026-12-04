@@ -3,23 +3,23 @@
 Inti: apa isi dokumen Tesla, kenapa pemerintah begitu menginginkannya,
 dan apa sebenarnya yang telah ia teliti.
 
-**[HOOK]** (bentuk: adegan dramatis)
+**[HOOK]** (bentuk: daftar isi yang mengejutkan)
 
-Januari, 1943. Seorang pelayan Hotel New Yorker mengetuk pintu kamar 3327. Tak ada jawaban. Ia membuka pintu… dan menemukan seorang pria tua terbaring tak bernyawa. Nikola Tesla. Usianya delapan puluh enam tahun.
+Rancangan petir buatan. Menara raksasa yang ingin mengirim listrik ke seluruh dunia tanpa kabel. Dan sebuah senjata yang konon mampu menjatuhkan sepuluh ribu pesawat sekaligus.
 
-Tak lama kemudian, orang-orang dari pemerintah datang. Mereka tidak mengurus jenazahnya. Mereka mengangkut koper-koper, kotak-kotak, dan tumpukan kertas miliknya.
+Semua itu tertulis di dalam tumpukan catatan Nikola Tesla. Catatan yang disita pemerintah Amerika, disegel, lalu diperiksa diam-diam.
 
-Apa yang begitu mereka takutkan dari catatan seorang kakek yang meninggal miskin?
+Apa sebenarnya yang tertulis di sana… dan kenapa pemerintah begitu menginginkannya?
 
 **[KONFLIK 1]** Kenapa pemerintah panik?
 
-Untuk memahaminya, kita harus mundur sembilan tahun.
+Semuanya bermula dari sebuah pengumuman.
 
 Juli 1934. Di hari ulang tahunnya yang ke-78, Tesla mengundang wartawan ke hotelnya. Seperti biasa, ia berpakaian rapi, tubuhnya kurus, matanya tajam. Lalu ia mengucapkan kalimat yang membuat koran-koran gempar.
 
 Ia mengaku telah merancang senjata yang mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri. Koran menjulukinya "sinar maut".
 
-Saat itu banyak yang menertawakannya. Tapi sembilan tahun kemudian, dunia sedang terbakar oleh Perang Dunia Kedua. Pesawat pengebom menghancurkan kota-kota di Eropa. Dan kini, pria yang mengaku punya senjata penangkal pesawat itu meninggal… meninggalkan semua rancangannya tanpa penjaga.
+Saat itu banyak yang menertawakannya. Tapi sembilan tahun kemudian, dunia sedang terbakar oleh Perang Dunia Kedua. Pesawat pengebom menghancurkan kota-kota di Eropa. Dan pria yang mengaku punya senjata penangkal pesawat itu kini telah tiada… meninggalkan semua rancangannya tanpa penjaga.
 
 Ada satu ketakutan besar: bagaimana jika rancangan itu jatuh ke tangan musuh?
 
@@ -78,7 +78,7 @@ Jika catatan Tesla memang tak berharga… kenapa ada yang perlu menyalinnya?
 ---
 
 **Fakta yang sebaiknya dicek:**
-- Tesla meninggal 7 Januari 1943 (ditemukan pelayan 8 Januari), Hotel New Yorker, kamar 3327, usia 86 tahun.
+- Tesla meninggal Januari 1943 (adegan kematian sengaja tidak diceritakan; sudah ditutup di Episode 2).
 - Penyitaan oleh Office of Alien Property, padahal Tesla warga negara AS sejak 1891.
 - Klaim "sinar maut" (Tesla menyebutnya *teleforce*): wawancara ulang tahun Juli 1934, angka 10.000 pesawat dan 250 mil (±400 km).
 - John G. Trump memeriksa dokumen akhir Januari 1943; kesimpulannya "spekulatif, filosofis, dan bersifat promosi".
