@@ -2,9 +2,7 @@
 
 **[HOOK]**
 
-Pernahkah kamu bertanya-tanya, siapa pria yang berani menantang Thomas Edison? Orang yang dulu bekerja untuknya… lalu menjadi musuh terbesarnya?
-
-Pertarungan mereka berdua menentukan listrik apa yang mengalir di rumahmu malam ini.
+Pernahkah kamu bertanya-tanya, siapa musuh terbesar Thomas Edison… dan kenapa listrik di rumahmu hari ini adalah miliknya?
 
 **[KONFLIK 1]**
 
