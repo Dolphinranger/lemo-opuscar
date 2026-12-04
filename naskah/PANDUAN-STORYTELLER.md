@@ -48,6 +48,8 @@ Yang direvisi adalah **kedalaman cerita**:
   percobaan yang gagal, tekanan dari luar (kritik, uang, pesaing), dan perasaan tokoh.
 - Konsekuensi: naskah boleh lebih panjang dari ±2 menit bila perlu demi kedalaman.
 - Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
+- **Berlaku untuk naskah berikutnya (Episode 3 dan seterusnya).** Episode 1 dan 2
+  TIDAK ditulis ulang; keduanya tetap seperti versi siap suara yang sudah ada.
 
 ## 5. Naskah yang disetujui
 
