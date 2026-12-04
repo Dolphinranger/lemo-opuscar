@@ -89,10 +89,11 @@ Siapa dia?
 - Episode 1 versi rapi untuk voice-over: `naskah/episode-01-edison-SUARA.txt`.
 - Aturan versi suara: tanpa label dan tanpa format tebal; angka dan tahun ditulis
   dengan huruf; jeda ditandai "..." dan baris kosong; kutipan yang belum pasti
-  diubah menjadi kalimat narator.
+  diubah menjadi kalimat narator; singkatan (AC/DC) diganti istilah Indonesia
+  (arus bolak-balik, arus searah) agar tidak salah dibaca TTS.
 
 ## 6. Rencana berikutnya
-- **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: DRAF di `naskah/episode-02-tesla-DRAF.md`.
+- **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: SIAP SUARA di `naskah/episode-02-tesla-SUARA.txt` (draf: `naskah/episode-02-tesla-DRAF.md`). Hook menyambung dari penutup Episode 1.
 - **Episode 3 (kandidat):** misteri catatan Tesla yang dibawa pemerintah setelah ia meninggal (jembatan dari akhir Episode 2).
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
