@@ -119,7 +119,9 @@ Siapa dia?
 
 ## 6. Rencana berikutnya
 - **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: SIAP SUARA di `naskah/episode-02-tesla-SUARA.txt` (draf: `naskah/episode-02-tesla-DRAF.md`). Hook menyambung dari penutup Episode 1.
-- **Episode 3 (kandidat):** misteri catatan Tesla yang dibawa pemerintah setelah ia meninggal (jembatan dari akhir Episode 2).
+- **Episode 3:** "Catatan yang Diburu", fokus pada isi dokumen Tesla dan kenapa pemerintah menginginkannya.
+  Status: DRAF di `naskah/episode-03-catatan-tesla-DRAF.md`. Hook bentuk adegan dramatis.
+- **Episode 4 (kandidat):** salinan dokumen Tesla yang dikirim ke pangkalan militer dan tak ditemukan lagi.
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
 
