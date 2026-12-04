@@ -33,6 +33,22 @@ Di chat baru, minta Claude membaca berkas ini dulu sebelum mulai menulis.
 - Di akhir naskah, cantumkan daftar **fakta yang sebaiknya dicek**.
 - Patokan tempo: ±140 kata per menit.
 
+## 4b. Revisi pengguna: pendalaman konflik (WAJIB)
+Struktur naskah (hook, konflik, fakta ilmiah, penutup) sudah benar dan tidak diubah.
+Yang direvisi adalah **kedalaman cerita**:
+- **Jangan melompat terlalu jauh.** Setiap perpindahan waktu atau peristiwa harus punya jembatan.
+  Penonton harus tahu bagaimana tokoh sampai dari titik A ke titik B.
+- **Perkenalkan tokoh dengan utuh:** siapa dia, dari mana asalnya, masa kecilnya,
+  kegagalan dan keberhasilan awalnya, dan sifat yang membentuknya.
+- **Ceritakan zamannya secara detail:** kondisi dunia saat itu, apa yang sudah ada sebelum
+  tokoh muncul (misalnya: apakah listrik sudah ada sebelum Edison?), dan siapa saja yang
+  pernah mencoba hal serupa.
+- **Jelaskan motif dan pemicu:** apa yang membuat tokoh terpikir untuk melakukan penemuannya.
+- **Konflik digali, bukan sekadar disebut:** penyebab masalah, apa taruhannya,
+  percobaan yang gagal, tekanan dari luar (kritik, uang, pesaing), dan perasaan tokoh.
+- Konsekuensi: naskah boleh lebih panjang dari ±2 menit bila perlu demi kedalaman.
+- Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
+
 ## 5. Naskah yang disetujui
 
 ### Episode 1: "Ribuan Kegagalan Sebelum Cahaya" (Thomas Alva Edison, ±2 menit)
