@@ -3,13 +3,13 @@
 Inti: apa isi dokumen Tesla, kenapa pemerintah begitu menginginkannya,
 dan apa sebenarnya yang telah ia teliti.
 
-**[HOOK]** (bentuk: daftar isi yang mengejutkan)
+**[HOOK]** (bentuk: pernyataan mengejutkan, usulan pengguna)
+
+Setelah catatan itu disita, pemerintah terkejut membaca isinya.
 
 Rancangan petir buatan. Menara raksasa yang ingin mengirim listrik ke seluruh dunia tanpa kabel. Dan sebuah senjata yang konon mampu menjatuhkan sepuluh ribu pesawat sekaligus.
 
-Semua itu tertulis di dalam tumpukan catatan Nikola Tesla. Catatan yang disita pemerintah Amerika, disegel, lalu diperiksa diam-diam.
-
-Apa sebenarnya yang tertulis di sana… dan kenapa pemerintah begitu menginginkannya?
+Apa sebenarnya yang telah diteliti Nikola Tesla… dan kenapa pemerintah begitu menginginkannya?
 
 **[KONFLIK 1]** Kenapa pemerintah panik?
 
