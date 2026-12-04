@@ -2,9 +2,9 @@
 
 **[HOOK]**
 
-Pernahkah kamu bertanya-tanya, kenapa listrik dari pembangkit yang jauhnya puluhan kilometer bisa sampai ke rumahmu dalam sekejap?
+Pernahkah kamu bertanya-tanya, siapa pria yang berani menantang Thomas Edison? Orang yang dulu bekerja untuknya… lalu menjadi musuh terbesarnya?
 
-Jawabannya lahir dari sebuah perang. Perang antara dua orang jenius… yang dulu pernah bekerja bersama.
+Pertarungan mereka berdua menentukan listrik apa yang mengalir di rumahmu malam ini.
 
 **[KONFLIK 1]**
 
