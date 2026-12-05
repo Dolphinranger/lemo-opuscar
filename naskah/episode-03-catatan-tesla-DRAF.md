@@ -17,9 +17,7 @@ Rancangan petir buatan. Menara raksasa yang ingin mengirim listrik ke seluruh du
 
 Semuanya bermula dari sebuah pengumuman.
 
-Juli 1934. Di hari ulang tahunnya yang ke-78, Tesla mengundang wartawan ke hotelnya. Seperti biasa, ia berpakaian rapi, tubuhnya kurus, matanya tajam. Lalu ia mengucapkan kalimat yang membuat koran-koran gempar.
-
-Ia mengaku telah merancang senjata yang mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri. Koran menjulukinya "sinar maut".
+Tahun 1934, Tesla mengucapkan kalimat yang membuat koran-koran gempar. Ia mengaku telah merancang senjata yang mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri. Koran menjulukinya "sinar maut".
 
 Saat itu banyak yang menertawakannya. Tapi sembilan tahun kemudian, dunia sedang terbakar oleh Perang Dunia Kedua. Pesawat pengebom menghancurkan kota-kota di Eropa. Dan pria yang mengaku punya senjata penangkal pesawat itu kini telah tiada… meninggalkan semua rancangannya tanpa penjaga.
 
@@ -82,7 +80,7 @@ Jika catatan Tesla memang tak berharga… kenapa ada yang perlu menyalinnya?
 **Fakta yang sebaiknya dicek:**
 - Tesla meninggal Januari 1943 (adegan kematian sengaja tidak diceritakan; sudah ditutup di Episode 2).
 - Penyitaan oleh Office of Alien Property, padahal Tesla warga negara AS sejak 1891.
-- Klaim "sinar maut" (Tesla menyebutnya *teleforce*): wawancara ulang tahun Juli 1934, angka 10.000 pesawat dan 250 mil (±400 km).
+- Klaim "sinar maut" (Tesla menyebutnya *teleforce*): pernyataan kepada pers tahun 1934, angka 10.000 pesawat dan 250 mil (±400 km).
 - John G. Trump memeriksa dokumen akhir Januari 1943; kesimpulannya "spekulatif, filosofis, dan bersifat promosi".
 - Colorado Springs 1899: panjang kilatan dan kisah padamnya pembangkit kota berasal dari catatan dan cerita Tesla sendiri (ditulis "konon").
 - Wardenclyffe: tinggi menara ±57 m, dana Morgan ±150.000 dolar, dibongkar 1917.
