@@ -50,6 +50,8 @@ Yang direvisi adalah **kedalaman cerita**:
 - Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
 - **Episode baru wajib menjawab persis misteri yang digantung episode sebelumnya.**
   Jangan berbelok ke topik lain walau masih berkaitan (pelajaran dari Episode 3).
+- **Alur waktu harus urut (maju terus).** Hindari maju-mundur (kilas balik / loncat ke depan);
+  hook berupa pertanyaan boleh, tapi cerita setelahnya berjalan kronologis.
 - **Satu episode, satu inti masalah.** Buang konflik yang tidak langsung melayani inti
   (pelajaran dari revisi Episode 3: fokus pada proses penemuan, bukan cabang cerita lain).
 - **Dalam tapi tidak bertele-tele.** Versi ±5 menit Episode 3 dinilai bertele-tele.
