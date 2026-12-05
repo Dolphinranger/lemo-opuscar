@@ -7,21 +7,21 @@ catatan itu jatuh ke tangan pihak lain. (Menjawab langsung misteri penutup Episo
 
 Apa sebenarnya yang telah diteliti Nikola Tesla… dan kenapa pemerintah begitu menginginkannya?
 
-**[PEMBUKA CERITA]**
+**[KONFLIK 1]** Kenapa pemerintah takut? (1934 → 1943)
 
-Setelah catatan itu disita, pemerintah terkejut membaca isinya. Di antara ribuan lembar kertas, ada rancangan sebuah senjata. Tesla menyebutnya *teleforce*. Koran-koran menjulukinya: sinar maut.
+Tahun 1934, Tesla mengumumkan kepada wartawan bahwa ia telah merancang sebuah senjata. Ia menyebutnya *teleforce*. Koran-koran menjulukinya: sinar maut. Senjata itu, katanya, mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri.
 
-**[KONFLIK 1]** Kenapa pemerintah takut?
+Tesla tidak hanya bicara. Tiga tahun kemudian, ia menawarkan rancangan itu ke berbagai negara. Konon, salah satunya bahkan sempat membayar untuk sebagian rancangannya.
 
-Bertahun-tahun sebelumnya, Tesla pernah mengumumkan kepada wartawan bahwa senjatanya mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri.
+Lalu Perang Dunia Kedua meletus. Pesawat pengebom menghancurkan kota demi kota. Dan pada Januari 1943, di tengah perang yang memuncak, Tesla tutup usia… meninggalkan semua catatannya tanpa penjaga.
 
-Dan Tesla tidak hanya bicara. Ia menawarkan rancangan itu ke berbagai negara. Konon, salah satunya bahkan sempat membayar untuk sebagian rancangannya.
-
-Kini tahun 1943. Perang Dunia Kedua sedang berkecamuk. Pesawat pengebom menghancurkan kota demi kota. Jika rancangan itu jatuh ke tangan musuh… akibatnya tak terbayangkan.
+Jika rancangan itu jatuh ke tangan musuh… akibatnya tak terbayangkan.
 
 **[PENYELESAIAN 1]**
 
-Pemerintah Amerika bergerak cepat. Semua barang Tesla disegel, dan seorang ahli listrik tegangan tinggi dari MIT, Profesor John G. Trump, ditugaskan membaca seluruh catatan itu. Pertanyaannya hanya satu: apakah senjata ini nyata?
+Pemerintah Amerika bergerak cepat. Semua barang Tesla disita dan disegel. Seorang ahli listrik tegangan tinggi dari MIT, Profesor John G. Trump, ditugaskan membaca seluruh catatan itu.
+
+Dan ketika lembar demi lembar dibuka, mereka terkejut. Rancangan sinar maut itu benar-benar ada di sana.
 
 **[KONFLIK 2]** Seperti apa senjata itu?
 
@@ -39,7 +39,7 @@ Kesimpulan Trump: catatan itu berisi gagasan spekulatif, tanpa cara nyata untuk 
 
 Kasusnya seharusnya selesai di sana.
 
-Tapi berkas FBI yang kemudian dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
+Tapi puluhan tahun kemudian, berkas FBI yang dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
 
 ---
 
