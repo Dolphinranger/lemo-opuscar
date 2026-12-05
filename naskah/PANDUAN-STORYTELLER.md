@@ -124,13 +124,14 @@ Siapa dia?
 - Aturan versi suara: tanpa label dan tanpa format tebal; angka dan tahun ditulis
   dengan huruf; jeda ditandai "..." dan baris kosong; kutipan yang belum pasti
   diubah menjadi kalimat narator; singkatan (AC/DC) diganti istilah Indonesia
-  (arus bolak-balik, arus searah) agar tidak salah dibaca TTS.
+  (arus bolak-balik, arus searah) agar tidak salah dibaca TTS; singkatan nama lembaga
+  ditulis panjang (MIT → Institut Teknologi Massachusetts); inisial tengah nama dihapus.
 
 ## 6. Rencana berikutnya
 - **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: SIAP SUARA di `naskah/episode-02-tesla-SUARA.txt` (draf: `naskah/episode-02-tesla-DRAF.md`). Hook menyambung dari penutup Episode 1.
 - **Episode 3:** "Catatan yang Ditakuti". Fokus: apa yang ditemukan pemerintah di catatan Tesla
   (rancangan senjata *teleforce* / sinar maut) dan kenapa mereka takut catatan itu jatuh ke pihak lain.
-  Status: DRAF v4 di `naskah/episode-03-catatan-tesla-DRAF.md`.
+  Status: SIAP SUARA di `naskah/episode-03-catatan-tesla-SUARA.txt` (draf: `naskah/episode-03-catatan-tesla-DRAF.md`).
   Catatan: versi "listrik tanpa kabel" (v2–v3) dibuang karena melenceng dari misteri penutup Episode 2.
 - **Seri listrik BERAKHIR di Episode 3** (keputusan pengguna). Tidak ada Episode 4.
   Penutup episode terakhir: misteri tetap ada (salinan yang hilang), tetapi TANPA pertanyaan penutup.
