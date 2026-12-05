@@ -50,6 +50,9 @@ Yang direvisi adalah **kedalaman cerita**:
 - Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
 - **Satu episode, satu inti masalah.** Buang konflik yang tidak langsung melayani inti
   (pelajaran dari revisi Episode 3: fokus pada proses penemuan, bukan cabang cerita lain).
+- **Dalam tapi tidak bertele-tele.** Versi ±5 menit Episode 3 dinilai bertele-tele.
+  Detail hanya dipakai bila langsung melayani inti; target ±2,5 menit (±350 kata),
+  dua konflik sudah cukup.
 - **Berlaku untuk naskah berikutnya (Episode 3 dan seterusnya).** Episode 1 dan 2
   TIDAK ditulis ulang; keduanya tetap seperti versi siap suara yang sudah ada.
 
@@ -124,7 +127,7 @@ Siapa dia?
 - **Episode 3:** "Listrik Tanpa Kabel". Fokus hanya pada isi catatan Tesla tentang listrik tanpa kabel
   dan proses penemuannya (kucing Mačak → kumparan Tesla → kebakaran 1895 → Colorado Springs → Wardenclyffe).
   Konflik lain (sinar maut, kotak hotel, pemeriksaan pemerintah) dibuang atas permintaan pengguna.
-  Status: DRAF v2 di `naskah/episode-03-catatan-tesla-DRAF.md`.
+  Status: DRAF v3 (ringkas) di `naskah/episode-03-catatan-tesla-DRAF.md`.
 - **Episode 4 (kandidat):** "detak bumi" (resonansi bumi yang diduga sudah dicatat Tesla).
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
