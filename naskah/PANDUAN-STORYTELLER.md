@@ -48,6 +48,8 @@ Yang direvisi adalah **kedalaman cerita**:
   percobaan yang gagal, tekanan dari luar (kritik, uang, pesaing), dan perasaan tokoh.
 - Konsekuensi: naskah boleh lebih panjang dari ±2 menit bila perlu demi kedalaman.
 - Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
+- **Episode baru wajib menjawab persis misteri yang digantung episode sebelumnya.**
+  Jangan berbelok ke topik lain walau masih berkaitan (pelajaran dari Episode 3).
 - **Satu episode, satu inti masalah.** Buang konflik yang tidak langsung melayani inti
   (pelajaran dari revisi Episode 3: fokus pada proses penemuan, bukan cabang cerita lain).
 - **Dalam tapi tidak bertele-tele.** Versi ±5 menit Episode 3 dinilai bertele-tele.
@@ -124,11 +126,11 @@ Siapa dia?
 
 ## 6. Rencana berikutnya
 - **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: SIAP SUARA di `naskah/episode-02-tesla-SUARA.txt` (draf: `naskah/episode-02-tesla-DRAF.md`). Hook menyambung dari penutup Episode 1.
-- **Episode 3:** "Listrik Tanpa Kabel". Fokus hanya pada isi catatan Tesla tentang listrik tanpa kabel
-  dan proses penemuannya (kucing Mačak → kumparan Tesla → kebakaran 1895 → Colorado Springs → Wardenclyffe).
-  Konflik lain (sinar maut, kotak hotel, pemeriksaan pemerintah) dibuang atas permintaan pengguna.
-  Status: DRAF v3 (ringkas) di `naskah/episode-03-catatan-tesla-DRAF.md`.
-- **Episode 4 (kandidat):** "detak bumi" (resonansi bumi yang diduga sudah dicatat Tesla).
+- **Episode 3:** "Catatan yang Ditakuti". Fokus: apa yang ditemukan pemerintah di catatan Tesla
+  (rancangan senjata *teleforce* / sinar maut) dan kenapa mereka takut catatan itu jatuh ke pihak lain.
+  Status: DRAF v4 di `naskah/episode-03-catatan-tesla-DRAF.md`.
+  Catatan: versi "listrik tanpa kabel" (v2–v3) dibuang karena melenceng dari misteri penutup Episode 2.
+- **Episode 4 (kandidat):** salinan catatan Tesla yang dikirim ke pangkalan militer dan tak ditemukan lagi.
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
 

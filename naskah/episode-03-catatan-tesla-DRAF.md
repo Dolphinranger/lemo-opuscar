@@ -1,47 +1,53 @@
-# Episode 3: "Listrik Tanpa Kabel" (Nikola Tesla, ±2,5 menit) — DRAF v3 (ringkas)
+# Episode 3: "Catatan yang Ditakuti" (Nikola Tesla, ±2,5 menit) — DRAF v4
 
-Inti: isi catatan Tesla tentang listrik tanpa kabel dan proses penemuannya.
+Inti: apa yang ditemukan pemerintah di catatan Tesla, sehingga mereka takut
+catatan itu jatuh ke tangan pihak lain. (Menjawab langsung misteri penutup Episode 2.)
 
 **[HOOK]**
 
-Apa sebenarnya yang ditulis Nikola Tesla di tumpukan catatannya… sampai ia yakin listrik bisa mengalir ke seluruh dunia tanpa satu kabel pun?
+Apa sebenarnya yang telah diteliti Nikola Tesla… dan kenapa pemerintah begitu menginginkannya?
 
-**[KONFLIK 1]** Listrik yang terikat kabel
+**[PEMBUKA CERITA]**
 
-Di catatan itu, ada satu mimpi yang ia kejar selama lebih dari empat puluh tahun: listrik tanpa kabel.
+Setelah catatan itu disita, pemerintah terkejut membaca isinya. Di antara ribuan lembar kertas, ada rancangan sebuah senjata. Tesla menyebutnya *teleforce*. Koran-koran menjulukinya: sinar maut.
 
-Pada zamannya, setiap lampu harus disambung kawat tembaga. Listrik tak bisa menembus udara, karena arusnya berganti arah terlalu lambat, hanya puluhan kali setiap detik.
+**[KONFLIK 1]** Kenapa pemerintah takut?
 
-**[PENYELESAIAN 1 + FAKTA ILMIAH]**
+Bertahun-tahun sebelumnya, Tesla pernah mengumumkan kepada wartawan bahwa senjatanya mampu menjatuhkan sepuluh ribu pesawat dari jarak empat ratus kilometer. Sebuah tembok energi tak terlihat yang bisa melindungi seluruh negeri.
 
-Tahun 1891, Tesla menciptakan kumparan Tesla: dua gulungan kawat yang membuat listrik berganti arah ratusan ribu kali setiap detik.
+Dan Tesla tidak hanya bicara. Ia menawarkan rancangan itu ke berbagai negara. Konon, salah satunya bahkan sempat membayar untuk sebagian rancangannya.
 
-Kuncinya adalah resonansi. Seperti mendorong ayunan tepat pada iramanya, dorongan kecil membuatnya melambung tinggi. Dua gulungan yang "seirama" membuat energi menumpuk, hingga tegangannya mencapai ratusan ribu volt.
+Kini tahun 1943. Perang Dunia Kedua sedang berkecamuk. Pesawat pengebom menghancurkan kota demi kota. Jika rancangan itu jatuh ke tangan musuh… akibatnya tak terbayangkan.
 
-Hasilnya mengejutkan. Di depan para ilmuwan, Tesla memegang sebuah tabung kaca tanpa kabel… dan tabung itu menyala di tangannya.
+**[PENYELESAIAN 1]**
 
-**[KONFLIK 2]** Dari beberapa meter ke seluruh dunia
+Pemerintah Amerika bergerak cepat. Semua barang Tesla disegel, dan seorang ahli listrik tegangan tinggi dari MIT, Profesor John G. Trump, ditugaskan membaca seluruh catatan itu. Pertanyaannya hanya satu: apakah senjata ini nyata?
 
-Tapi alat itu hanya bekerja dalam jarak dekat. Setelah percobaannya di Colorado Springs, Tesla membangun menara Wardenclyffe setinggi hampir enam puluh meter. Namun penelitian itu dihentikan.
+**[KONFLIK 2]** Seperti apa senjata itu?
+
+Rancangannya berupa tabung raksasa yang menembakkan butiran logam super kecil, lebih kecil dari debu, dipacu tegangan listrik jutaan volt hingga melesat hampir secepat cahaya. Tesla yakin semburan partikel itu bisa menembus udara sejauh ratusan kilometer, lalu menghancurkan apa pun yang dihantamnya.
 
 **[PENYELESAIAN 2 + FAKTA ILMIAH]**
 
-Apakah mimpinya gagal? Tidak sepenuhnya.
+Ide menembakkan partikel dengan listrik ternyata nyata. Akselerator partikel modern bekerja dengan prinsip serupa. Tapi di dalam akselerator, partikel melesat di ruang hampa.
 
-Pengisi daya HP tanpa kabel bekerja dengan prinsip yang sama: energi berpindah lewat medan magnet di antara dua gulungan kawat. Masalahnya, semakin jauh jaraknya, energi menyebar ke segala arah dan melemah. Untuk beberapa sentimeter, sempurna. Untuk seluruh dunia, terlalu banyak yang terbuang.
+Di udara terbuka, ceritanya berbeda. Setiap butir partikel akan menabrak miliaran molekul udara, seperti peluru yang ditembakkan ke dalam pasir. Ia berbelok, menyebar, dan kehilangan tenaganya jauh sebelum mencapai pesawat.
+
+Kesimpulan Trump: catatan itu berisi gagasan spekulatif, tanpa cara nyata untuk membuat senjata.
 
 **[PENUTUP + MISTERI]**
 
-Sampai akhir hidupnya, Tesla yakin bumi bisa bergetar seperti lonceng, dan getaran itu bisa membawa listrik ke mana saja. Banyak yang menyebutnya khayalan.
+Kasusnya seharusnya selesai di sana.
 
-Tapi lima puluh tahun kemudian, ilmuwan menemukan bahwa bumi memang punya getaran alami, berdenyut beberapa kali setiap detik, dipicu petir di seluruh dunia. Dan angka di catatan Tesla… tidak jauh berbeda.
+Tapi berkas FBI yang kemudian dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
 
-Bagaimana ia bisa mendengar detak bumi, setengah abad sebelum ilmuwan membuktikannya?
+Jika catatan itu memang tak berbahaya… kenapa ada yang perlu menyalinnya?
 
 ---
 
 **Fakta yang sebaiknya dicek:**
-- Kumparan Tesla sekitar 1891; demonstrasi tabung menyala tanpa kabel 1891–1892.
-- Colorado Springs 1899; pengamatan "gelombang diam" setelah petir tercatat di catatannya.
-- Wardenclyffe: ±57 m, dana Morgan, dibongkar 1917.
-- Resonansi Schumann (diprediksi 1952, ±7,83 kali per detik); kemiripan dengan angka Tesla masih diperdebatkan, jadi ditulis sebagai pertanyaan.
+- Klaim *teleforce* kepada pers tahun 1934: 10.000 pesawat, 250 mil (±400 km).
+- Tesla menawarkan rancangannya ke beberapa negara (AS, Inggris, Uni Soviet, dan lainnya) sekitar 1937. Kabar Uni Soviet membayar ±25.000 dolar untuk sebagian rancangan (1939) berasal dari penulis biografi; ditulis "konon".
+- Barang Tesla disita Office of Alien Property, Januari 1943; John G. Trump (MIT) memeriksa dan menyimpulkan "spekulatif, filosofis, dan bersifat promosi".
+- Rancangan: tabung vakum berujung terbuka yang menembakkan partikel logam (misalnya tungsten atau merkuri) dengan tegangan jutaan volt. "Hampir secepat cahaya" adalah klaim Tesla sendiri.
+- Salinan ke pangkalan militer (Wright Field) yang tak ditemukan lagi: dari arsip FBI yang dirilis, detailnya masih diperdebatkan; ditulis sebagai pertanyaan.
