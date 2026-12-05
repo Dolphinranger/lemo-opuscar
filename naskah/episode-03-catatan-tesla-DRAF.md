@@ -41,6 +41,10 @@ Kasusnya seharusnya selesai di sana.
 
 Tapi puluhan tahun kemudian, berkas FBI yang dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
 
+Hingga hari ini, belum ada satu pun penelitian lanjutan yang bisa memastikan apakah rancangan di dalam catatan Tesla itu benar-benar bisa diwujudkan.
+
+Sinar maut Tesla… tetap menjadi misteri.
+
 ---
 
 **Fakta yang sebaiknya dicek:**
