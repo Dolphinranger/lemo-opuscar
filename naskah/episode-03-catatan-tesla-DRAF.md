@@ -35,11 +35,7 @@ Di udara terbuka, ceritanya berbeda. Setiap butir partikel akan menabrak miliara
 
 Kesimpulan Trump: catatan itu berisi gagasan spekulatif, tanpa cara nyata untuk membuat senjata.
 
-**[PENUTUP + MISTERI]**
-
-Kasusnya seharusnya selesai di sana.
-
-Tapi puluhan tahun kemudian, berkas FBI yang dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
+**[PENUTUP]**
 
 Hingga hari ini, belum ada satu pun penelitian lanjutan yang bisa memastikan apakah rancangan di dalam catatan Tesla itu benar-benar bisa diwujudkan.
 
@@ -52,4 +48,3 @@ Sinar maut Tesla… tetap menjadi misteri.
 - Tesla menawarkan rancangannya ke beberapa negara (AS, Inggris, Uni Soviet, dan lainnya) sekitar 1937. Kabar Uni Soviet membayar ±25.000 dolar untuk sebagian rancangan (1939) berasal dari penulis biografi; ditulis "konon".
 - Barang Tesla disita Office of Alien Property, Januari 1943; John G. Trump (MIT) memeriksa dan menyimpulkan "spekulatif, filosofis, dan bersifat promosi".
 - Rancangan: tabung vakum berujung terbuka yang menembakkan partikel logam (misalnya tungsten atau merkuri) dengan tegangan jutaan volt. "Hampir secepat cahaya" adalah klaim Tesla sendiri.
-- Salinan ke pangkalan militer (Wright Field) yang tak ditemukan lagi: dari arsip FBI yang dirilis, detailnya masih diperdebatkan; ditulis sebagai pertanyaan.
