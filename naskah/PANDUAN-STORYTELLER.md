@@ -48,6 +48,8 @@ Yang direvisi adalah **kedalaman cerita**:
   percobaan yang gagal, tekanan dari luar (kritik, uang, pesaing), dan perasaan tokoh.
 - Konsekuensi: naskah boleh lebih panjang dari ±2 menit bila perlu demi kedalaman.
 - Contoh kritik: Episode 1 dinilai terlalu simpel dan tidak mendalam.
+- **Satu episode, satu inti masalah.** Buang konflik yang tidak langsung melayani inti
+  (pelajaran dari revisi Episode 3: fokus pada proses penemuan, bukan cabang cerita lain).
 - **Berlaku untuk naskah berikutnya (Episode 3 dan seterusnya).** Episode 1 dan 2
   TIDAK ditulis ulang; keduanya tetap seperti versi siap suara yang sudah ada.
 
@@ -119,9 +121,11 @@ Siapa dia?
 
 ## 6. Rencana berikutnya
 - **Episode 2:** Nikola Tesla dan "Perang Arus" (DC vs AC). Status: SIAP SUARA di `naskah/episode-02-tesla-SUARA.txt` (draf: `naskah/episode-02-tesla-DRAF.md`). Hook menyambung dari penutup Episode 1.
-- **Episode 3:** "Catatan yang Diburu", fokus pada isi dokumen Tesla dan kenapa pemerintah menginginkannya.
-  Status: DRAF di `naskah/episode-03-catatan-tesla-DRAF.md`. Hook bentuk adegan dramatis.
-- **Episode 4 (kandidat):** salinan dokumen Tesla yang dikirim ke pangkalan militer dan tak ditemukan lagi.
+- **Episode 3:** "Listrik Tanpa Kabel". Fokus hanya pada isi catatan Tesla tentang listrik tanpa kabel
+  dan proses penemuannya (kucing Mačak → kumparan Tesla → kebakaran 1895 → Colorado Springs → Wardenclyffe).
+  Konflik lain (sinar maut, kotak hotel, pemeriksaan pemerintah) dibuang atas permintaan pengguna.
+  Status: DRAF v2 di `naskah/episode-03-catatan-tesla-DRAF.md`.
+- **Episode 4 (kandidat):** "detak bumi" (resonansi bumi yang diduga sudah dicatat Tesla).
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
 
