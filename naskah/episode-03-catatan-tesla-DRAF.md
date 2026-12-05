@@ -1,4 +1,4 @@
-# Episode 3: "Catatan yang Ditakuti" (Nikola Tesla, ±2,5 menit) — DRAF v4
+# Episode 3 (FINAL SERI): "Catatan yang Ditakuti" (Nikola Tesla, ±2,5 menit) — DRAF v4
 
 Inti: apa yang ditemukan pemerintah di catatan Tesla, sehingga mereka takut
 catatan itu jatuh ke tangan pihak lain. (Menjawab langsung misteri penutup Episode 2.)
@@ -40,8 +40,6 @@ Kesimpulan Trump: catatan itu berisi gagasan spekulatif, tanpa cara nyata untuk 
 Kasusnya seharusnya selesai di sana.
 
 Tapi berkas FBI yang kemudian dibuka untuk publik menyebut bahwa sebagian catatan Tesla sempat disalin dan dikirim ke sebuah pangkalan militer. Dan ketika salinan itu dicari kembali… tak seorang pun bisa menemukannya.
-
-Jika catatan itu memang tak berbahaya… kenapa ada yang perlu menyalinnya?
 
 ---
 

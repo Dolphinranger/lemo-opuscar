@@ -130,7 +130,8 @@ Siapa dia?
   (rancangan senjata *teleforce* / sinar maut) dan kenapa mereka takut catatan itu jatuh ke pihak lain.
   Status: DRAF v4 di `naskah/episode-03-catatan-tesla-DRAF.md`.
   Catatan: versi "listrik tanpa kabel" (v2–v3) dibuang karena melenceng dari misteri penutup Episode 2.
-- **Episode 4 (kandidat):** salinan catatan Tesla yang dikirim ke pangkalan militer dan tak ditemukan lagi.
+- **Seri listrik BERAKHIR di Episode 3** (keputusan pengguna). Tidak ada Episode 4.
+  Penutup episode terakhir: misteri tetap ada (salinan yang hilang), tetapi TANPA pertanyaan penutup.
 - Ide lain: medan elektromagnetik, yaitu kenapa lampu menyala seketika padahal elektron
   di kabel bergerak sangat lambat (misteri dari draf versi pertama).
 
