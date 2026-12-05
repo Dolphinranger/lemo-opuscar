@@ -22,11 +22,7 @@ Hasilnya mengejutkan. Di depan para ilmuwan, Tesla memegang sebuah tabung kaca t
 
 **[KONFLIK 2]** Dari beberapa meter ke seluruh dunia
 
-Tapi keajaiban itu hanya bekerja dalam jarak beberapa meter. Tesla ingin lebih: seluruh dunia.
-
-Di Colorado Springs, ia menciptakan petir buatan dan menemukan bahwa bumi seolah ikut bergetar setelah petir menyambar. Ia yakin bumi adalah penghantar raksasa. Jika "dipukul" tepat pada iramanya, seperti lonceng, listrik bisa merambat ke mana saja.
-
-Dengan uang bankir J.P. Morgan, ia membangun menara Wardenclyffe setinggi hampir enam puluh meter. Tapi dana dihentikan. Menara itu tak pernah menyala sempurna, lalu dihancurkan.
+Tapi alat itu hanya bekerja dalam jarak dekat. Setelah percobaannya di Colorado Springs, Tesla membangun menara Wardenclyffe setinggi hampir enam puluh meter. Namun penelitian itu dihentikan.
 
 **[PENYELESAIAN 2 + FAKTA ILMIAH]**
 
@@ -36,7 +32,7 @@ Pengisi daya HP tanpa kabel bekerja dengan prinsip yang sama: energi berpindah l
 
 **[PENUTUP + MISTERI]**
 
-Sampai akhir hidupnya, Tesla yakin bumi bisa bergetar seperti lonceng. Banyak yang menyebutnya khayalan.
+Sampai akhir hidupnya, Tesla yakin bumi bisa bergetar seperti lonceng, dan getaran itu bisa membawa listrik ke mana saja. Banyak yang menyebutnya khayalan.
 
 Tapi lima puluh tahun kemudian, ilmuwan menemukan bahwa bumi memang punya getaran alami, berdenyut beberapa kali setiap detik, dipicu petir di seluruh dunia. Dan angka di catatan Tesla… tidak jauh berbeda.
 
